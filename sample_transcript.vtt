@@ -1,0 +1,35 @@
+WEBVTT
+
+NOTE This is an auto-generated Teams meeting transcript.
+
+1
+00:00:05.000 --> 00:00:12.000
+Neha: Good morning everyone. Let's start the standup and go around quickly.
+
+2
+00:00:13.000 --> 00:00:20.000
+Akshay: I'll look into the flaky test failure in the CI pipeline today and report back.
+
+3
+00:00:21.000 --> 00:00:29.000
+Neha: Thanks Akshay. Manoj, can you review the pull request for the auth module by Thursday?
+
+4
+00:00:30.000 --> 00:00:37.000
+Manoj: Sure, I'll get the auth PR reviewed by Thursday end of day.
+
+5
+00:00:38.000 --> 00:00:45.000
+Swapnil: Just a status update from my side — the deployment last night went fine, nothing pending.
+
+6
+00:00:46.000 --> 00:00:55.000
+Neha: Great. One more thing — someone needs to update the onboarding docs, they are out of date.
+
+7
+00:00:56.000 --> 00:01:03.000
+Priya: I can take the onboarding docs and finish them this week.
+
+8
+00:01:04.000 --> 00:01:10.000
+Neha: Perfect. That's all, thanks everyone.
